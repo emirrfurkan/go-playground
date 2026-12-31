@@ -1,0 +1,4 @@
+# Örnek config dosyası
+app_name = nsosyal
+port = 8080
+debug = true
